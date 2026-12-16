@@ -154,12 +154,6 @@ The app runs on `http://localhost:5173`. In development, requests to `/api/*` ar
 
 Deployed on Vercel. `vercel.json` rewrites `/api/*` to the backend and sends all other routes to `index.html` for client-side routing.
 
-## Roadmap
-
-- [ ] Arabic / RTL support
-- [ ] Automated tests
-- [ ] Fix remaining TypeScript strict-mode warnings
-
 ## Author
 
 **Menna** — Software Engineering student, frontend / full-stack developer.
