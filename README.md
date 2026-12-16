@@ -11,7 +11,7 @@
 
 </div>
 
-![ServEase landing page](docs/screenshots/landing-hero.png)
+![ServEase landing page](screenshots/landing-hero.png)
 
 ## About
 
@@ -55,23 +55,27 @@ This repository is the **frontend**. It talks to a separate NestJS + MongoDB bac
 
 ### Authentication
 
-| Sign in |---|
+| User sign in | Admin login |
 |---|---|
-| ![Customer sign in](screenshots/signin.png) | ![Provider sign up](/screenshots/signin2.png) |
+| ![Customer sign in](screenshots/signin.png) | ![Admin sign in](screenshots/admin-login.png) |
 
-| Provider sign up | Admin login |
+| Provider sign up | Customer sign up |
 |---|---|
-| ![Provider sign up](docs/screenshots/signup-provider.png) | ![Admin login](docs/screenshots/admin-login.png) |
+| ![Provider sign up](screenshots/signup-provider.png) | ![Customer sign up](screenshots/signup-customer.png) |
 
 | Forgot password | Email OTP verification |
 |---|---|
-| ![Forgot password](docs/screenshots/forgot-password.png) | ![OTP verification](docs/screenshots/verify-otp.png) |
+| ![Forgot password](screenshots/forgot-password.png) | ![OTP verification](screenshots/verify-otp.png) |
 
-### Provider onboarding & payments
+### Home pages & dashboard
 
-| Pending admin approval | Payment successful | Payment failed |
-|---|---|---|
-| ![Pending approval](docs/screenshots/pending-approval.png) | ![Payment success](docs/screenshots/payment-success.png) | ![Payment failed](docs/screenshots/payment-failed.png) |
+| Customer home | Provider home |
+|---|---|
+| ![Customer home](screenshots/customer-home.png) | ![Provider home](screenshots/provider-home.png) |
+
+| Admin dashboard |
+|---|
+| ![Admin dashboard](screenshots/admin-dashboard.png) |
 
 
 ## Tech Stack
@@ -149,12 +153,6 @@ The app runs on `http://localhost:5173`. In development, requests to `/api/*` ar
 ## Deployment
 
 Deployed on Vercel. `vercel.json` rewrites `/api/*` to the backend and sends all other routes to `index.html` for client-side routing.
-
-## Roadmap
-
-- [ ] Arabic / RTL support
-- [ ] Automated tests
-- [ ] Fix remaining TypeScript strict-mode warnings
 
 ## Author
 
